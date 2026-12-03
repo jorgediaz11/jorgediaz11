@@ -17,15 +17,26 @@
 * **Data & BI Tools:** `Power BI`, `DAX`, `SQL Server`, `Excel`
 * **DevOps & IT:** `Git`, `GitHub`, `TI Support`, `DBA Administration`
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats 01
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/jorgediaz11?cardType=github&theme=dracula&fontFamily=Roboto&preferLogin=false)](https://git.io/awesome-stats-card)
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/jorgediaz11?cardType=github&theme=github_dark&fontFamily=Roboto&preferLogin=false)](https://git.io/awesome-stats-card)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jorgediaz11&theme=dracula&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jorgediaz11&theme=github_dark&hide_border=true)](https://git.io/streak-stats)
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jorgediaz11&theme=dracula)
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jorgediaz11&theme=github_dark)
 
 [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
+
+### 📊 GitHub Stats 02
+
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/jorgediaz11?cardType=github&theme=dark&fontFamily=Roboto&preferLogin=false&bg_color=0d1117&border_color=30363d&color=c9d1d9&title_color=8b949e&icon_color=8b949e)](https://git.io/awesome-stats-card)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jorgediaz11&theme=dark&hide_border=true&bg_color=0d1117&border_color=30363d&ring=8b949e&fire=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e)](https://git.io/streak-stats)
+
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jorgediaz11&theme=github_dark)
+
+[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
+
 
 ### 📊 GitHub Stats & Activity
 
