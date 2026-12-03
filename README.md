@@ -17,9 +17,20 @@
 * **Data & BI Tools:** `Power BI`, `DAX`, `SQL Server`, `Excel`
 * **DevOps & IT:** `Git`, `GitHub`, `TI Support`, `DBA Administration`
 
-### 📊 GitHub Stats 01
+### 📊 GitHub Stats
 
 [![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/jorgediaz11?cardType=github&theme=github_dark&fontFamily=Roboto&preferLogin=false)](https://git.io/awesome-stats-card)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jorgediaz11&theme=github_dark&hide_border=true)](https://git.io/streak-stats)
+
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jorgediaz11&theme=github_dark)
+
+[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
+
+
+### 📊 GitHub Stats 02
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jorgediaz11&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/jorgediaz11)
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jorgediaz11&theme=github_dark&hide_border=true)](https://git.io/streak-stats)
 
